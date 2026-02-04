@@ -16,149 +16,60 @@
     }
     .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
     
-    /* Header */
-    header {
-      padding: 40px 0;
-      text-align: center;
-    }
-    .logo {
-      font-size: 48px;
-      margin-bottom: 10px;
-    }
-    h1 {
-      font-size: 3rem;
-      font-weight: 700;
-      margin-bottom: 16px;
-      text-shadow: 0 2px 10px rgba(0,0,0,0.3);
-    }
-    .tagline {
-      font-size: 1.4rem;
-      opacity: 0.9;
-      max-width: 600px;
-      margin: 0 auto 40px;
-      line-height: 1.6;
-    }
+    header { padding: 40px 0; text-align: center; }
+    .logo { font-size: 48px; margin-bottom: 10px; }
+    h1 { font-size: 3rem; font-weight: 700; margin-bottom: 16px; text-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+    h2 { font-size: 2rem; margin-bottom: 30px; text-align: center; }
+    .tagline { font-size: 1.4rem; opacity: 0.9; max-width: 600px; margin: 0 auto 40px; line-height: 1.6; }
     
-    /* CTA Buttons */
-    .cta-buttons {
-      display: flex;
-      gap: 16px;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin-bottom: 60px;
-    }
-    .btn {
-      padding: 16px 32px;
-      border-radius: 12px;
-      font-size: 1.1rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-    }
-    .btn-primary {
-      background: #fff;
-      color: #0A3622;
-    }
-    .btn-secondary {
-      background: rgba(255,255,255,0.15);
-      color: #fff;
-      border: 2px solid rgba(255,255,255,0.3);
-    }
+    .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 60px; }
+    .btn { padding: 16px 32px; border-radius: 12px; font-size: 1.1rem; font-weight: 600; text-decoration: none; transition: transform 0.2s, box-shadow 0.2s; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+    .btn-primary { background: #fff; color: #0A3622; }
+    .btn-secondary { background: rgba(255,255,255,0.15); color: #fff; border: 2px solid rgba(255,255,255,0.3); }
     
-    /* Features */
-    .features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 30px;
-      margin-bottom: 60px;
-    }
-    .feature {
-      background: rgba(255,255,255,0.1);
-      backdrop-filter: blur(10px);
-      border-radius: 16px;
-      padding: 30px;
-      border: 1px solid rgba(255,255,255,0.1);
-    }
-    .feature-icon {
-      font-size: 40px;
-      margin-bottom: 16px;
-    }
-    .feature h3 {
-      font-size: 1.3rem;
-      margin-bottom: 12px;
-    }
-    .feature p {
-      opacity: 0.85;
-      line-height: 1.6;
-    }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 60px; }
+    .feature { background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border-radius: 16px; padding: 30px; border: 1px solid rgba(255,255,255,0.1); }
+    .feature-icon { font-size: 40px; margin-bottom: 16px; }
+    .feature h3 { font-size: 1.3rem; margin-bottom: 12px; }
+    .feature p { opacity: 0.85; line-height: 1.6; }
     
-    /* Screenshot */
-    .screenshot-section {
-      text-align: center;
-      margin-bottom: 60px;
-    }
-    .screenshot-section h2 {
-      font-size: 2rem;
-      margin-bottom: 30px;
-    }
-    .screenshot-frame {
-      background: #000;
-      border-radius: 24px;
-      padding: 12px;
-      display: inline-block;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
-    }
-    .screenshot-frame iframe {
-      border-radius: 16px;
-      border: none;
-      width: 375px;
-      height: 667px;
-    }
+    /* Comparison Table */
+    .comparison-section { margin-bottom: 60px; }
+    .comparison-table { width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.3); border-radius: 16px; overflow: hidden; }
+    .comparison-table th, .comparison-table td { padding: 16px 12px; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .comparison-table th { background: rgba(0,0,0,0.3); font-weight: 600; }
+    .comparison-table th:first-child, .comparison-table td:first-child { text-align: left; padding-left: 20px; }
+    .comparison-table tr:last-child td { border-bottom: none; }
+    .comparison-table .highlight { background: rgba(74, 222, 128, 0.15); }
+    .check { color: #4ade80; }
+    .cross { color: #f87171; }
+    .partial { color: #fbbf24; }
+    .competitor-name { font-size: 0.85rem; opacity: 0.8; }
     
-    /* Benefits */
-    .benefits {
-      background: rgba(0,0,0,0.2);
-      border-radius: 20px;
-      padding: 40px;
-      margin-bottom: 60px;
-    }
-    .benefits h2 {
-      text-align: center;
-      font-size: 2rem;
-      margin-bottom: 30px;
-    }
-    .benefits-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-    }
-    .benefit-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-    }
-    .benefit-item .check {
-      color: #4ade80;
-      font-size: 24px;
-      flex-shrink: 0;
-    }
+    .screenshot-section { text-align: center; margin-bottom: 60px; }
+    .screenshot-frame { background: #000; border-radius: 24px; padding: 12px; display: inline-block; box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+    .screenshot-frame iframe { border-radius: 16px; border: none; width: 375px; height: 667px; }
     
-    /* Footer */
-    footer {
-      text-align: center;
-      padding: 40px 0;
-      opacity: 0.7;
-      border-top: 1px solid rgba(255,255,255,0.1);
-    }
+    .benefits { background: rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; margin-bottom: 60px; }
+    .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .benefit-item { display: flex; align-items: flex-start; gap: 12px; }
+    .benefit-item .check { font-size: 24px; flex-shrink: 0; }
+    
+    /* Pricing hint */
+    .pricing-hint { text-align: center; margin-bottom: 60px; padding: 40px; background: rgba(255,255,255,0.05); border-radius: 16px; }
+    .pricing-hint h3 { font-size: 1.5rem; margin-bottom: 16px; }
+    .pricing-hint p { opacity: 0.85; max-width: 600px; margin: 0 auto; }
+    
+    footer { text-align: center; padding: 40px 0; opacity: 0.7; border-top: 1px solid rgba(255,255,255,0.1); }
     
     @media (max-width: 768px) {
       h1 { font-size: 2rem; }
+      h2 { font-size: 1.5rem; }
       .tagline { font-size: 1.1rem; }
       .screenshot-frame iframe { width: 100%; max-width: 375px; height: 500px; }
+      .comparison-table { font-size: 0.85rem; }
+      .comparison-table th, .comparison-table td { padding: 10px 6px; }
     }
   </style>
 </head>
@@ -170,7 +81,7 @@
       <p class="tagline">The modern engineering log for professional yacht crews. Track machinery, manage maintenance, and keep your vessel running smoothly — even offline.</p>
       <div class="cta-buttons">
         <a href="https://fragrance-coordinator-alice-combining.trycloudflare.com" target="_blank" class="btn btn-primary">Try Live Demo</a>
-        <a href="#features" class="btn btn-secondary">Learn More</a>
+        <a href="#compare" class="btn btn-secondary">Compare Platforms</a>
       </div>
     </header>
     
@@ -206,7 +117,109 @@
         <p>Multi-user support with role-based permissions. Keep your whole engineering team on the same page.</p>
       </div>
     </section>
-    
+
+    <!-- Comparison Section -->
+    <section class="comparison-section" id="compare">
+      <h2>How We Compare</h2>
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th class="highlight">Yacht Log Keeper</th>
+            <th>IDEA Yacht<br><span class="competitor-name">Est. 2001</span></th>
+            <th>Helm CONNECT<br><span class="competitor-name">Enterprise</span></th>
+            <th>Spreadsheets<br><span class="competitor-name">DIY</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mobile App (iOS/Android)</td>
+            <td class="highlight"><span class="check">✓</span> Native</td>
+            <td><span class="partial">~</span> Web-based</td>
+            <td><span class="partial">~</span> Limited</td>
+            <td><span class="cross">✗</span></td>
+          </tr>
+          <tr>
+            <td>Offline-First</td>
+            <td class="highlight"><span class="check">✓</span> Full sync</td>
+            <td><span class="cross">✗</span></td>
+            <td><span class="cross">✗</span></td>
+            <td><span class="partial">~</span> Manual</td>
+          </tr>
+          <tr>
+            <td>Engineering Logs</td>
+            <td class="highlight"><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="partial">~</span></td>
+          </tr>
+          <tr>
+            <td>Machinery Tracking</td>
+            <td class="highlight"><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="partial">~</span></td>
+          </tr>
+          <tr>
+            <td>Parts Inventory</td>
+            <td class="highlight"><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="partial">~</span></td>
+          </tr>
+          <tr>
+            <td>Task Management</td>
+            <td class="highlight"><span class="check">✓</span></td>
+            <td><span class="check">✓</span> Snag List</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">✗</span></td>
+          </tr>
+          <tr>
+            <td>Photo Attachments</td>
+            <td class="highlight"><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">✗</span></td>
+          </tr>
+          <tr>
+            <td>Direct Ordering</td>
+            <td class="highlight"><span class="partial">~</span> Coming soon</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="cross">✗</span></td>
+          </tr>
+          <tr>
+            <td>Easy Setup</td>
+            <td class="highlight"><span class="check">✓</span> Minutes</td>
+            <td><span class="partial">~</span> Days</td>
+            <td><span class="cross">✗</span> Weeks</td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>Modern UI/UX</td>
+            <td class="highlight"><span class="check">✓</span></td>
+            <td><span class="partial">~</span></td>
+            <td><span class="partial">~</span></td>
+            <td><span class="cross">✗</span></td>
+          </tr>
+          <tr>
+            <td>Pricing</td>
+            <td class="highlight"><span class="check">$</span> Affordable</td>
+            <td><span class="cross">$$$</span></td>
+            <td><span class="cross">$$$$</span></td>
+            <td><span class="check">Free</span></td>
+          </tr>
+          <tr>
+            <td>Best For</td>
+            <td class="highlight">All yacht sizes</td>
+            <td>400GT+ yachts</td>
+            <td>Commercial fleets</td>
+            <td>Basic tracking</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
     <section class="screenshot-section">
       <h2>See It In Action</h2>
       <div class="screenshot-frame">
@@ -217,30 +230,20 @@
     <section class="benefits">
       <h2>Why Yacht Log Keeper?</h2>
       <div class="benefits-grid">
-        <div class="benefit-item">
-          <span class="check">✓</span>
-          <span>Built by yacht engineers, for yacht engineers</span>
-        </div>
-        <div class="benefit-item">
-          <span class="check">✓</span>
-          <span>Modern, fast, and easy to use</span>
-        </div>
-        <div class="benefit-item">
-          <span class="check">✓</span>
-          <span>No complex setup or training required</span>
-        </div>
-        <div class="benefit-item">
-          <span class="check">✓</span>
-          <span>Works on iOS, Android, and web</span>
-        </div>
-        <div class="benefit-item">
-          <span class="check">✓</span>
-          <span>Secure cloud backup with Supabase</span>
-        </div>
-        <div class="benefit-item">
-          <span class="check">✓</span>
-          <span>Regular updates and improvements</span>
-        </div>
+        <div class="benefit-item"><span class="check">✓</span><span>Built by yacht engineers, for yacht engineers</span></div>
+        <div class="benefit-item"><span class="check">✓</span><span>Works offline at sea — syncs when connected</span></div>
+        <div class="benefit-item"><span class="check">✓</span><span>No complex setup or training required</span></div>
+        <div class="benefit-item"><span class="check">✓</span><span>Works on iOS, Android, and web</span></div>
+        <div class="benefit-item"><span class="check">✓</span><span>Fraction of the cost of enterprise solutions</span></div>
+        <div class="benefit-item"><span class="check">✓</span><span>Regular updates based on crew feedback</span></div>
+      </div>
+    </section>
+
+    <section class="pricing-hint">
+      <h3>💰 Simple, Transparent Pricing</h3>
+      <p>No enterprise contracts. No per-seat fees. One price for your whole crew. Contact us for early access pricing.</p>
+      <div style="margin-top: 20px;">
+        <a href="mailto:hello@cycloneyachts.com" class="btn btn-primary">Get Early Access</a>
       </div>
     </section>
     
